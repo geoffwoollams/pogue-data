@@ -8991,6 +8991,9 @@
       "wide": {
         "file": "art/command-and-conquer-red-alert-wide.jpg",
         "sha256": "781c02266bdf1f3e76e079217d4316ec1db4cde43c22a9edef1c9ed58b02fa76"
+      },
+      "options": {
+        "env": "WINEDOSBOX_CONF=dosbox.memsize=32"
       }
     },
     {
@@ -33206,6 +33209,9 @@
       "wide": {
         "file": "art/the-dig-wide.jpg",
         "sha256": "d0d4e9a41c821e00869346a62102c8ebb6709f9547ab770df8c8afc695661dfc"
+      },
+      "options": {
+        "env": "WINEDOSBOX_PRE=mount -u c >nul|mount c .. >nul|c:|cd dig"
       }
     },
     {
