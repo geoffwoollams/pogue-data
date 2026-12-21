@@ -8967,6 +8967,9 @@
       "wide": {
         "file": "art/command-and-conquer-wide.jpg",
         "sha256": "073d4f1402813e55397163d14713352c42ff3c4b71f56113c1a7a42d0620f86d"
+      },
+      "options": {
+        "env": "WINEDOSBOX_PRE=mount -u c >nul|mount c .. >nul|c:|cd cc"
       }
     },
     {
@@ -14272,6 +14275,9 @@
       "wide": {
         "file": "art/full-throttle-wide.jpg",
         "sha256": "b86f87e9409a4622531f91f3ab8f6e8e4553d1a72b2383332033fd03f7816f91"
+      },
+      "options": {
+        "env": "WINEDOSBOX_PRE=mount -u c >nul|mount c .. >nul|c:|cd throttle"
       }
     },
     {
@@ -15216,6 +15222,9 @@
       "wide": {
         "file": "art/grand-theft-auto-wide.jpg",
         "sha256": "90e2316593ab49e7a43f5f8af0a2e3240164ec6af6a6245b63395798989f55c7"
+      },
+      "options": {
+        "env": "WINEDOSBOX_PRE=mount -u c >nul|mount c .. >nul|c:|cd gtados"
       }
     },
     {
@@ -27528,6 +27537,9 @@
       "wide": {
         "file": "art/screamer-wide.jpg",
         "sha256": "af10ba854fd83241c913a0c3481d7bc2ce0e9823c807e1b2ae077750457a76ba"
+      },
+      "options": {
+        "env": "WINEDOSBOX_PRE=mount -u c >nul|mount c .. >nul|c:|cd screamer"
       }
     },
     {
