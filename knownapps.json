@@ -6090,6 +6090,9 @@
       "wide": {
         "file": "art/blackthorne-wide.jpg",
         "sha256": "3301be41d2efc6ecad2a8d929d10e85ecca303f92d0bd3f4872a90686c265b34"
+      },
+      "options": {
+        "env": "WINEDOSBOX_PRE=if not exist pogue.set autotype -w 3 -p 0.7 enter enter enter enter enter enter enter enter enter enter enter enter enter|if not exist pogue.set setup|if not exist pogue.set echo done>pogue.set"
       }
     },
     {
@@ -30462,12 +30465,12 @@
       "id": "tie-fighter",
       "title": "Star Wars: TIE Fighter",
       "kind": "dos",
-      "exe": "tiefcht.com",
+      "exe": "tie.exe",
       "sha256": [
-        "9468ff4562a4e238c032e3706c7918445633ca6a8ea5ff91cd870590dc2948ed"
+        "4ab8b37165f3dd84ee2626e2e70d119fc9e8211e66197797790aee2863bc4232"
       ],
       "releases": {
-        "9468ff4562a4e238c032e3706c7918445633ca6a8ea5ff91cd870590dc2948ed": "tiefcht.com (7191 bytes)"
+        "4ab8b37165f3dd84ee2626e2e70d119fc9e8211e66197797790aee2863bc4232": "tie.exe (368365 bytes)"
       },
       "icon": {
         "file": "art/tie-fighter.png",
@@ -32158,6 +32161,9 @@
       "wide": {
         "file": "art/system-shock-wide.jpg",
         "sha256": "c16d46c93844dd2bf19a6dfd816ca930963214c780dbbb548c368cc799eeb48a"
+      },
+      "options": {
+        "env": "WINEDOSBOX_CONF=dos.ems=false;dos.xms=false;dos.umb=false;dosbox.memsize=32\nWINEDOSBOX_PRE=mount -u c >nul|mount c ../.. >nul|mount -u d >nul|mount d .. -t cdrom >nul|c:|d:\\cdrom\\cdshock.exe|exit"
       }
     },
     {
@@ -33206,12 +33212,12 @@
       "id": "elder-scrolls-daggerfall",
       "title": "The Elder Scrolls II: Daggerfall",
       "kind": "dos",
-      "exe": "FALL.EXE",
+      "exe": "DAGGER.EXE",
       "sha256": [
-        "a1ba4cea45a88180044f3deccbc89225f51623d96e33f02eb8e5030dbed213e9"
+        "ba67c93b575147c770799e5792c9b8c29dd61caf4077d7add4bb8cac70517a21"
       ],
       "releases": {
-        "a1ba4cea45a88180044f3deccbc89225f51623d96e33f02eb8e5030dbed213e9": "FALL.EXE (1851675 bytes)"
+        "ba67c93b575147c770799e5792c9b8c29dd61caf4077d7add4bb8cac70517a21": "DAGGER.EXE (Razor 1911 CD copy, runs from C:\\DAGGER)"
       },
       "icon": {
         "file": "art/elder-scrolls-daggerfall.png",
@@ -33224,6 +33230,9 @@
       "wide": {
         "file": "art/elder-scrolls-daggerfall-wide.jpg",
         "sha256": "997cd05c75d8e39ad78fc840cf7bf64b3187187e4f1fb5c44ef8327f99c653ea"
+      },
+      "options": {
+        "env": "WINEDOSBOX_CONF=dos.ems=false;cpu.core=normal;dosbox.memsize=63\nWINEDOSBOX_PRE=mount -u c >nul|mount c .. >nul|c:|cd dagger"
       }
     },
     {
@@ -33598,12 +33607,10 @@
       "kind": "dos",
       "exe": "vikings.exe",
       "sha256": [
-        "a9221425fa6155ee73b4dff5a90b7b44ae017e12e60ac015fd1ba1f980472cc4",
-        "ca4de0d1df0bfec0a76b20d25f9402b8d481d762b81f6ff35fc5247e794d04ef"
+        "a9221425fa6155ee73b4dff5a90b7b44ae017e12e60ac015fd1ba1f980472cc4"
       ],
       "releases": {
-        "a9221425fa6155ee73b4dff5a90b7b44ae017e12e60ac015fd1ba1f980472cc4": "vikings.exe (142144 bytes)",
-        "ca4de0d1df0bfec0a76b20d25f9402b8d481d762b81f6ff35fc5247e794d04ef": "vik.exe (45088 bytes)"
+        "a9221425fa6155ee73b4dff5a90b7b44ae017e12e60ac015fd1ba1f980472cc4": "vikings.exe (142144 bytes)"
       },
       "icon": {
         "file": "art/lost-vikings.png",
@@ -34234,18 +34241,6 @@
       ],
       "releases": {
         "5fbdd74eb870fed2743d5ba45aa2e28eb058c05b67de667d89f7dcbd47ff274a": "tiebreak.exe (73837 bytes)"
-      }
-    },
-    {
-      "id": "tie-fighter-1994",
-      "title": "Tie Fighter",
-      "kind": "dos",
-      "exe": "tie.exe",
-      "sha256": [
-        "4ab8b37165f3dd84ee2626e2e70d119fc9e8211e66197797790aee2863bc4232"
-      ],
-      "releases": {
-        "4ab8b37165f3dd84ee2626e2e70d119fc9e8211e66197797790aee2863bc4232": "tie.exe (368365 bytes)"
       }
     },
     {
@@ -35486,6 +35481,9 @@
       "wide": {
         "file": "art/ultima-7-wide.jpg",
         "sha256": "33e6ba55bdfeca6ff5e822be9c8bccb49961e931b818f7beb2c4fd576eb89f54"
+      },
+      "options": {
+        "env": "WINEDOSBOX_CONF=dos.ems=false"
       }
     },
     {
