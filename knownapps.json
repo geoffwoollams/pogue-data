@@ -38435,6 +38435,101 @@
         "winver": "win95",
         "colors256": true
       }
+    },
+    {
+      "id": "survivalcraft-2",
+      "title": "Survivalcraft 2",
+      "kind": "store",
+      "package": [
+        "20961CandyRufusGames.Survivalcraft2"
+      ],
+      "notes": [
+        "Plays: the menus, a new world and the island with its on-screen touch controls (version 2.1.33.0)."
+      ]
+    },
+    {
+      "id": "asphalt-8-airborne-store",
+      "title": "Asphalt 8: Airborne",
+      "kind": "store",
+      "package": [
+        "GAMELOFTSA.Asphalt8Airborne"
+      ],
+      "notes": [
+        {
+          "text": "Version 9.3.9.0 starts past the Gameloft splash screen, but the window stays black: the game engine does not create its screen yet.",
+          "level": "warning"
+        }
+      ]
+    },
+    {
+      "id": "fifa-17-mobile",
+      "title": "FIFA 17 Mobile Soccer",
+      "kind": "store",
+      "package": [
+        "ElectronicArtsMobile.FIFA17Mobile"
+      ],
+      "notes": [
+        {
+          "text": "Starts, then stops at \"Network required\": the game only plays online with EA's servers.",
+          "level": "warning"
+        }
+      ]
+    },
+    {
+      "id": "dead-trigger-2-store",
+      "title": "Dead Trigger 2",
+      "kind": "store",
+      "package": [
+        "FE286988.DeadTrigger2forWindows"
+      ],
+      "notes": [
+        {
+          "text": "Windows Phone 8.1 (ARM) build: starts and shows its splash screen, but has not got to its menu yet.",
+          "level": "warning"
+        }
+      ]
+    },
+    {
+      "id": "wp-geometry-dash",
+      "title": "Geometry Dash",
+      "kind": "store",
+      "package": [
+        "WindowsPhone.GeometryDash.8c1e6e3b"
+      ],
+      "notes": [
+        {
+          "text": "The menu shows and answers touches, but it is drawn in a narrow part of the window (the picture is not scaled to the landscape screen yet).",
+          "level": "warning"
+        }
+      ]
+    },
+    {
+      "id": "wp-captain-america-tws",
+      "title": "Captain America: The Winter Soldier",
+      "kind": "store",
+      "package": [
+        "WindowsPhone.CaptainAmericaTWS.2e8ba936"
+      ],
+      "notes": [
+        {
+          "text": "Does not start yet: its native renderer stops in the first frame.",
+          "level": "warning"
+        }
+      ]
+    },
+    {
+      "id": "wp-fifa-14",
+      "title": "FIFA 14",
+      "kind": "store",
+      "package": [
+        "WindowsPhone.FIFA14.0ed6989b"
+      ],
+      "notes": [
+        {
+          "text": "Does not start yet: its game library (EA.dll) refuses to load.",
+          "level": "warning"
+        }
+      ]
     }
   ]
 }
