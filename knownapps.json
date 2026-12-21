@@ -38474,7 +38474,7 @@
       ],
       "notes": [
         {
-          "text": "Version 9.3.9.0 starts past the Gameloft splash screen, but the window stays black: the game engine does not create its screen yet.",
+          "text": "Version 9.3.9.0 (64-bit) starts, takes the age and terms screen, reaches the menus and the tutorial race, and takes the mouse and keyboard. Some 3D graphics still show glitches (noisy terrain, a dark block beside the car), and the game was only tried offline for a short time: controller, sound and longer races are not checked.",
           "level": "warning"
         }
       ]
