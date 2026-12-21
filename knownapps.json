@@ -920,6 +920,17 @@
       ]
     },
     {
+      "id": "candy-crush-saga",
+      "title": "Candy Crush Saga",
+      "kind": "store",
+      "package": [
+        "king.com.CandyCrushSaga"
+      ],
+      "options": {
+        "phone": false
+      }
+    },
+    {
       "id": "1000-miglia",
       "title": "1000 Miglia",
       "kind": "dos",
