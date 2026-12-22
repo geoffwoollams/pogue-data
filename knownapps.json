@@ -280,6 +280,51 @@
       }
     },
     {
+      "id": "gta2",
+      "title": "Grand Theft Auto 2",
+      "kind": "windows",
+      "exe": "gta2.exe",
+      "sha256": [
+        "ba6c02c10d15b62ae794c1acb1b618a8005113ad61af61e23206f4f988b92e95"
+      ],
+      "notes": [
+        {
+          "text": "Multiplayer uses DirectPlay: wine-pogue hosts and joins DirectPlay games over the local network (TCP/IP), but this has not been tried with this game yet. The game asks for its CD (or the GTAUDIO folder) at start.",
+          "level": "info"
+        }
+      ]
+    },
+    {
+      "id": "grand-theft-auto-windows",
+      "title": "Grand Theft Auto (Windows version)",
+      "kind": "windows",
+      "exe": "gtawin.exe",
+      "sha256": [
+        "5af3c1d90a85f694b184f3fc242e5f8f13b01bfe9bc706c655e97b7bc21599c8"
+      ],
+      "notes": [
+        {
+          "text": "Multiplayer uses DirectPlay: wine-pogue hosts and joins DirectPlay games over the local network (TCP/IP), but this has not been tried with this game yet.",
+          "level": "info"
+        }
+      ]
+    },
+    {
+      "id": "lords-of-the-realm-2-windows",
+      "title": "Lords of the Realm II (Windows version)",
+      "kind": "windows",
+      "exe": "LORDS2.EXE",
+      "sha256": [
+        "d31f27cfa014fa65fc1e51a56aa62f14999992597b8fb9724673be8fa82928cd"
+      ],
+      "notes": [
+        {
+          "text": "Multiplayer uses DirectPlay: wine-pogue hosts and joins DirectPlay games over the local network (TCP/IP), but this has not been tried with this game yet.",
+          "level": "info"
+        }
+      ]
+    },
+    {
       "id": "doom95",
       "title": "Doom95",
       "kind": "windows",
