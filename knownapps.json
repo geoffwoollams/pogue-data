@@ -853,8 +853,8 @@
       ],
       "notes": [
         {
-          "text": "It crashes when a contraption breaks apart (on the menu after about a minute, too).",
-          "level": "warning"
+          "text": "In wine-pogue 12.0-rc3-pogue19 and older, the menu's title and buttons are sometimes hidden behind the hills: start it again. Fixed in newer ones.",
+          "level": "info"
         }
       ]
     },
