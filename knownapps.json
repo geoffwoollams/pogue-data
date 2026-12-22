@@ -38553,7 +38553,7 @@
       ],
       "notes": [
         {
-          "text": "Windows Phone 8.1 (ARM) build: starts and shows its splash screen, but has not got to its menu yet.",
+          "text": "Windows Phone 8.1 (ARM) build: reaches its main menu with a wine-pogue newer than 12.0-rc3-pogue19. PLAY needs the game's own server: without internet it only says that communication failed. Playing online is untested.",
           "level": "warning"
         }
       ]
