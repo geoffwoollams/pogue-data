@@ -38581,7 +38581,7 @@
       ],
       "notes": [
         {
-          "text": "Does not start yet: its native renderer stops in the first frame.",
+          "text": "Starts, then asks to download its extra content: the package holds only the menus. Offline it goes no further; the download has not been tried.",
           "level": "warning"
         }
       ]
@@ -38595,7 +38595,7 @@
       ],
       "notes": [
         {
-          "text": "Does not start yet: its game library (EA.dll) refuses to load.",
+          "text": "Starts up to its terms of service dialog, and starts again with its saved settings. The menus and matches have not been tested.",
           "level": "warning"
         }
       ]
