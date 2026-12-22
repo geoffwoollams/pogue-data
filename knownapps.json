@@ -38554,6 +38554,21 @@
           "level": "warning"
         }
       ]
+    },
+    {
+      "id": "worms-wmd",
+      "title": "Worms W.M.D",
+      "kind": "windows",
+      "exe": "Worms W.M.D.exe",
+      "sha256": [
+        "9cb6078e288070f247ac37c5634b50f7c670c5e29898aaa03cfd83a5acd0c997"
+      ],
+      "notes": [
+        {
+          "text": "The GOG version (Galaxy SDK 1.128) starts and reaches the main menu signed in as your name, with its achievements and stats kept offline. It needs the Visual C++ 2012 MFC DLLs, which Pogue downloads at first setup and puts in the game's prefix. Lobbies and peer-to-peer packets go to other wine-pogue players on the same network; the game's own online multiplayer menus haven't been tested yet.",
+          "level": "info"
+        }
+      ]
     }
   ]
 }
