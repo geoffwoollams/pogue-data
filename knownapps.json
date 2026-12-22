@@ -38525,7 +38525,7 @@
       ],
       "notes": [
         {
-          "text": "Version 9.3.9.0 (64-bit) plays offline: the menus and the tutorial race work with sound, mouse, keyboard and a controller, and it remembers your age and profile. Tilt steering, touch and its online parts are not checked.",
+          "text": "Version 9.3.9.0 (64-bit) plays offline: the menus and the tutorial race work with sound, mouse, keyboard, a controller and the on-screen touch controls, and it remembers your age and profile. This version offers no tilt steering. Its online parts are not checked.",
           "level": "warning"
         }
       ]
@@ -38539,7 +38539,7 @@
       ],
       "notes": [
         {
-          "text": "Starts, then stops at \"Network required\": the game only plays online with EA's servers.",
+          "text": "Starts, then stops at \"Network required\": the game only plays online, and EA's servers now answer \"under maintenance\" (December 2026).",
           "level": "warning"
         }
       ]
@@ -38581,7 +38581,7 @@
       ],
       "notes": [
         {
-          "text": "Starts, then asks to download its extra content: the package holds only the menus. Offline it goes no further; the download has not been tried.",
+          "text": "Can't be played any more: it has to download its content first, and Gameloft's server no longer knows the game (December 2026). It stays on its title picture online, and offline it asks for a connection.",
           "level": "warning"
         }
       ]
@@ -38595,7 +38595,7 @@
       ],
       "notes": [
         {
-          "text": "Plays offline: the menus and a match work, with sound and saves, and a controller works in the menus (not tried in a match). \"Login to Origin\" opens a black page that only closing the game leaves: web pages can't be shown yet in Windows Phone games.",
+          "text": "Plays offline: the menus and a match work, with sound and saves, and a controller plays it all (right stick: pointer, A: tap; hold A and move to swipe). \"Login to Origin\" opens a black page that only closing the game leaves: web pages can't be shown yet in Windows Phone games.",
           "level": "warning"
         }
       ]
