@@ -38567,8 +38567,8 @@
       ],
       "notes": [
         {
-          "text": "The menu shows and answers touches, but it is drawn in a narrow part of the window (the picture is not scaled to the landscape screen yet).",
-          "level": "warning"
+          "text": "Windows Phone (ARM) build: plays with a wine-pogue newer than 12.0-rc3-pogue19 (menu and levels tested with the mouse). In older ones the picture is cut to a square at the right and PLAY does not answer.",
+          "level": "info"
         }
       ]
     },
