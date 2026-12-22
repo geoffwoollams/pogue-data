@@ -286,6 +286,12 @@
       "exe": "Doom95.exe",
       "sha256": [
         "209aaa8f56e982ad21cad48d853e6a926900062f8f46757c649ccc7e2249dec8"
+      ],
+      "notes": [
+        {
+          "text": "LAN games work: in its launcher choose \"Internet TCP/IP Connection For DirectPlay\", then New Game on one computer and Join Game on the other (both must be on the same network).",
+          "level": "info"
+        }
       ]
     },
     {
