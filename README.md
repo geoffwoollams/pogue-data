@@ -49,3 +49,12 @@ Files that [wine-pogue](https://github.com/geoffwoollams/wine-pogue) and [Pogue]
 - `min_pogue`: the first Pogue the entry is for (one that understands its options); older ones skip it.
 
 Pogue's repository has an editor for this list, `tools/known-editor` (adds games from their programs, counts their SHA-256, finds names and pictures, sets every option, checks the list, tries it in Pogue and publishes it). Or: `pogue --known-entry <the game's program>` prints an entry for a game as it is set up on your PC, with its SHA-256, name and options: set a game up well, then paste its entry here. A changed entry reaches players the next time Pogue starts; values a player changed stay theirs, and values taken out of an entry go back to Pogue's defaults.
+
+## Licence
+
+The lists and the text here are under the GPL 3.0 or later ([LICENSE](LICENSE)). The pictures in `art/` belong to the games' owners,
+and the files in the releases keep their own licences.
+
+One term is added under section 7(b) of the GPL 3: the attribution **"Based on wine-pogue-downloads by Geoff Woollams,
+https://github.com/geoffwoollams/wine-pogue-downloads"** must be kept in every copy, modified version and work based on it. [NOTICE](NOTICE)
+says where.
