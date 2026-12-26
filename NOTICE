@@ -1,6 +1,6 @@
-wine-pogue-downloads
+pogue-data
 Copyright (C) 2026 Geoff Woollams
-https://github.com/geoffwoollams/wine-pogue-downloads
+https://github.com/geoffwoollams/pogue-data
 
 downloads.txt, knownapps.json and the text here are licensed under the GNU General Public License, version 3 or (at your option)
 any later version
@@ -13,7 +13,7 @@ Additional term (section 7(b) of the GNU General Public License version 3, which
 General Public License version 3 through its section 1): the following attribution must be preserved in every
 copy and every modified version of the work covered by those licences, and in any work based on it:
 
-    Based on wine-pogue-downloads by Geoff Woollams, https://github.com/geoffwoollams/wine-pogue-downloads
+    Based on pogue-data by Geoff Woollams, https://github.com/geoffwoollams/pogue-data
 
 It must be kept
   - in source form: in this NOTICE file, or in a file of the same purpose at the top of the distributed source;

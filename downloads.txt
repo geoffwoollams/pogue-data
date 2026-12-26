@@ -1,6 +1,6 @@
 # wine-pogue downloads: the files wine-pogue downloads on players' machines, read by win16rt (the Windows 3.x
 # runtimes, DOSBox-X), uwptool.py (framework packages) and scripts/check-downloads.sh. They fetch this file from the
-# main branch of https://github.com/geoffwoollams/wine-pogue-downloads, else of wine-pogue (releases before pogue17
+# main branch of https://github.com/geoffwoollams/pogue-data, else of wine-pogue (releases before pogue17
 # only look there: keep both copies the same), at most once a day, kept in ~/.cache/wine-pogue/downloads.txt, and fall
 # back to the copies built into them, so a changed address, a mirror or a new DOSBox-X build reaches players without a
 # wine-pogue release.
@@ -18,12 +18,12 @@
 #              %-encoded, %20 for a space)
 #
 # Never change a checksum because a download changed: find the identical file elsewhere and add it as a source.
-# Files of our own (DOSBox-X ...) are published in https://github.com/geoffwoollams/wine-pogue-downloads releases.
+# Files of our own (DOSBox-X ...) are published in https://github.com/geoffwoollams/pogue-data releases.
 
 vb3run.exe 1 3ca3ad6332f83b5c2b86e4758afa400150f07ae66ce8b850d8f9d6bcd47ad4cd 0 https://download.microsoft.com/download/vb30/utility/1/w9xnt4/en-us/vb3run.exe
 VBRUN123.ZIP 1 7a5f0a1c443c4fb676fa0341e8c8d47bb9e4dca82d73376d565e673e7180db65 0 https://archive.org/download/VBRUN123_ZIP/VBRUN123.ZIP
 BestOfEntertainmentPack.zip 1 757b0c9eb606f95a7874096903d170895bc86e11f4c8c964df3a811a2d324d40 0 https://archive.org/download/best-of-entertainment-games-disk-1/BestOfEntertainmentPack.zip
-dosbox-x dosbox-x-2026.12.01-pogue4 ad76ac5bd7ab4fa24a8ee02869cb787b6e6e55dace192bb1b56635a294c47fc7 0 https://github.com/geoffwoollams/wine-pogue-downloads/releases/download/dosbox-x-2026.12.01-pogue4/wine-pogue-dosbox-x-x86_64.tar.xz
+dosbox-x dosbox-x-2026.12.01-pogue4 ad76ac5bd7ab4fa24a8ee02869cb787b6e6e55dace192bb1b56635a294c47fc7 0 https://github.com/geoffwoollams/pogue-data/releases/download/dosbox-x-2026.12.01-pogue4/wine-pogue-dosbox-x-x86_64.tar.xz
 framework/Microsoft.Advertising.Xaml/x64 10.1811.1.0 01f4a38b4f203b49287fbe2664f609446e90842765d27666f8fa2c3204981710 0 https://api.nuget.org/v3-flatcontainer/microsoft.advertising.xaml/10.1811.22001/microsoft.advertising.xaml.10.1811.22001.nupkg#SDK/Windows%2520Kits/10/ExtensionSDKs/Microsoft.Advertising.Xaml/10.0/Appx/x64/Microsoft.Advertising.Xaml.x64.10.0.appx
 framework/Microsoft.Advertising.Xaml/x86 10.1811.1.0 4257009c262848cefca60aa6c492e89cf8a76b41155ac4590e9ef613530b0ca6 0 https://api.nuget.org/v3-flatcontainer/microsoft.advertising.xaml/10.1811.22001/microsoft.advertising.xaml.10.1811.22001.nupkg#SDK/Windows%2520Kits/10/ExtensionSDKs/Microsoft.Advertising.Xaml/10.0/Appx/x86/Microsoft.Advertising.Xaml.x86.10.0.appx
 framework/Microsoft.Services.Store.Engagement/x64 10.0.23012.0 b6a50a8155bafd82727b5d5d1a3db513e8e972e3a08740f7cd241a5b474eb328 0 https://api.nuget.org/v3-flatcontainer/microsoft.services.store.engagement/10.2307.3001/microsoft.services.store.engagement.10.2307.3001.nupkg#SDK/Windows%2520Kits/10/ExtensionSDKs/Microsoft.Services.Store.Engagement/10.0/Appx/x64/Microsoft.Services.Store.Engagement.x64.10.0.appx

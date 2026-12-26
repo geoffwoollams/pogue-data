@@ -1,4 +1,4 @@
-# wine-pogue downloads
+# pogue-data
 
 Files that [wine-pogue](https://github.com/geoffwoollams/wine-pogue) and [Pogue](https://github.com/geoffwoollams/pogue) download on players' machines, kept apart from their own releases so that updating them never needs a new wine-pogue or Pogue release and never becomes wine-pogue's "latest" release.
 
@@ -11,6 +11,6 @@ Files that [wine-pogue](https://github.com/geoffwoollams/wine-pogue) and [Pogue]
 The lists and the text here are under the GPL 3.0 or later ([LICENSE](LICENSE)). The pictures in `art/` belong to the games' owners,
 and the files in the releases keep their own licences.
 
-One term is added under section 7(b) of the GPL 3: the attribution **"Based on wine-pogue-downloads by Geoff Woollams,
-https://github.com/geoffwoollams/wine-pogue-downloads"** must be kept in every copy, modified version and work based on it. [NOTICE](NOTICE)
+One term is added under section 7(b) of the GPL 3: the attribution **"Based on pogue-data by Geoff Woollams,
+https://github.com/geoffwoollams/pogue-data"** must be kept in every copy, modified version and work based on it. [NOTICE](NOTICE)
 says where.
