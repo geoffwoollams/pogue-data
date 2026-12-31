@@ -6,6 +6,7 @@ hash = "6A7504D7D0275AA5" # default.xex
     name = "Unlocked FPS"
     desc = "For screens faster than 60 Hz: the game shows as many frames a second as the graphics card can make, instead of 30. Its speed stays as it is."
     is_enabled = false
+    # Where it is was found by boma for xenia's game patches.
 
     [[patch.be32]]
         address = 0x82592bd0

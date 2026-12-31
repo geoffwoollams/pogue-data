@@ -6,6 +6,7 @@ hash = "8B80FF41FE0EF8F0" # default.xex
     name = "60 FPS"
     desc = "The game runs at 60 frames a second instead of 30. Speed, sound and films stay as they are, and menus open a little faster. Needs a graphics card that keeps up; with a slower one the game shows fewer frames, at the right speed."
     is_enabled = false
+    # Where it is was found by boma for xenia's game patches.
 
     [[patch.be32]]
         address = 0x823de290

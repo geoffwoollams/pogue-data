@@ -1,0 +1,17 @@
+title_name = "Mirror's Edge (TU2)"
+title_id = "45410850"
+hash = "64079AA28F886F3C" # default.xex
+
+[[patch]]
+    name = "Unlocked FPS"
+    desc = "For screens faster than 60 Hz: the game shows as many frames a second as the graphics card can make, instead of 30. Its speed stays as it is."
+    is_enabled = false
+    # Where it is was found by illusion and boma for xenia's game patches.
+
+    [[patch.be32]]
+        address = 0x8255d534
+        value = 0x60000000 # keep the game from setting the value below
+
+    [[patch.be8]]
+        address = 0x82830d23
+        value = 0x00 # don't wait for the screen
