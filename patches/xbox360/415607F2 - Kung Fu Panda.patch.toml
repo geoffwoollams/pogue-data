@@ -1,0 +1,24 @@
+title_name = "Kung Fu Panda"
+title_id = "415607F2"
+hash = "CB186BE0234BCDAB" # default.xex
+
+[[patch]]
+    name = "Crash fix"
+    desc = "The game no longer closes by itself after a while. When it waited for a picture to be finished, it could take one that had only just been started for a finished one."
+    is_enabled = true
+
+    [[patch.be32]]
+        address = 0x826fdde4
+        value = 0x815f0000 # the number of jobs waiting first, then of those running, as jobs go from one to the other
+
+    [[patch.be32]]
+        address = 0x826fdde8
+        value = 0x817e0000
+
+    [[patch.be32]]
+        address = 0x826fde0c
+        value = 0x815f0000
+
+    [[patch.be32]]
+        address = 0x826fde10
+        value = 0x817e0000
