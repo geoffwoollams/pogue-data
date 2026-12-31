@@ -1,0 +1,12 @@
+title_name = "Sonic & All-Stars Racing Transformed"
+title_id = "5345085D"
+hash = "559ED70FF388B5D7" # default.xex
+
+[[patch]]
+    name = "Unlocked FPS"
+    desc = "For screens faster than 60 Hz: the game shows as many frames a second as the graphics card can make, instead of 30. Its speed stays as it is."
+    is_enabled = false
+
+    [[patch.be8]]
+        address = 0x82cd9633
+        value = 0x00 # don't wait for the screen

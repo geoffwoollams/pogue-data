@@ -1,0 +1,16 @@
+title_name = "Bulletstorm"
+title_id = "454108EF"
+hash = "D61EAED8BB6A1365" # default.xex
+
+[[patch]]
+    name = "Unlocked FPS"
+    desc = "For screens faster than 60 Hz: the game shows as many frames a second as the graphics card can make, instead of 30. Its speed stays as it is."
+    is_enabled = false
+
+    [[patch.be32]]
+        address = 0x82591de8
+        value = 0x60000000 # keep the game from setting the value below
+
+    [[patch.be8]]
+        address = 0x82c7bb5f
+        value = 0x00 # don't wait for the screen

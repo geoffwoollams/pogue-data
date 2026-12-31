@@ -1,0 +1,12 @@
+title_name = "Assassin's Creed II"
+title_id = "5553083B"
+hash = "8B80FF41FE0EF8F0" # default.xex
+
+[[patch]]
+    name = "60 FPS"
+    desc = "The game runs at 60 frames a second instead of 30. Speed, sound and films stay as they are, and menus open a little faster. Needs a graphics card that keeps up; with a slower one the game shows fewer frames, at the right speed."
+    is_enabled = false
+
+    [[patch.be32]]
+        address = 0x823de290
+        value = 0x39600001 # show a new frame at every refresh of the screen, not every second one
