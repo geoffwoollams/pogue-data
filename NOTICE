@@ -2,9 +2,8 @@ pogue-data
 Copyright (C) 2026 Geoff Woollams
 https://github.com/geoffwoollams/pogue-data
 
-downloads.txt, knownapps.json and the text here are licensed under the GNU General Public License, version 3 or (at your option)
-any later version
-(LICENSE).
+The lists of downloads, knownapps.json, patches/ and the text here are licensed under the GNU General Public License,
+version 3 or (at your option) any later version (LICENSE).
 
 The pictures in art/ are of the games they show and belong to those games' owners; they are not under that licence. The
 files in the releases, and those the lists point to, keep their own licences.

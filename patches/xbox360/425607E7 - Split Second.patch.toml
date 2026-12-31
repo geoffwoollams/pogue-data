@@ -1,0 +1,79 @@
+title_name = "Split/Second"
+title_id = "425607E7"
+hash = [
+    "A6AD0EC126E33DBA", # default.xex
+    "35B9BC4C073598CB"  # SPLITSECOND1.DLL
+]
+
+[[patch]]
+    name = "60 FPS"
+    desc = "The game runs at 60 frames a second instead of 30. Speed, clocks and physics stay as they are. Needs a graphics card that keeps up; with a slower one the game shows fewer frames, at the right speed. Slow motion stays at 30."
+    is_enabled = false
+
+    [[patch.be32]]
+        address = 0x88216178
+        value = 0x38800001 # show a new frame at every refresh of the screen, not every second one
+
+    [[patch.be32]]
+        address = 0x88242ccc
+        value = 0x38800001 # show a new frame at every refresh of the screen, not every second one
+
+    [[patch.be32]]
+        address = 0x882887ec
+        value = 0x38800001 # show a new frame at every refresh of the screen, not every second one
+
+    [[patch.be32]]
+        address = 0x8823e150
+        value = 0x816b9388 # slow motion, in a check left over from the making of the game: find the part that draws
+
+    [[patch.be32]]
+        address = 0x8823e154
+        value = 0x39440001 # 1, or 2 while the slow motion is on (it makes every frame one step long)
+
+    [[patch.be32]]
+        address = 0x8823e158
+        value = 0x914b0728 # so slow motion waits for every second refresh, and is as slow as before
+
+    [[patch.be32]]
+        address = 0x8823e15c
+        value = 0x48000018 # past the rest of that check
+
+    [[patch.be32]]
+        address = 0x882d2134
+        value = 0x60000000 # let a frame be one sixtieth of a second long, not at least two
+
+    [[patch.be32]]
+        address = 0x88e8660c
+        value = 0x0000000a # rumble, collision with the surroundings: 10 frames instead of 5, to last as long as before
+
+    [[patch.be32]]
+        address = 0x88e86664
+        value = 0x0000000a # rumble, collision with cars: 10 frames instead of 5, to last as long as before
+
+    [[patch.be32]]
+        address = 0x88e86684
+        value = 0x00000006 # rumble, collision with objects: 6 frames instead of 3, to last as long as before
+
+    [[patch.be32]]
+        address = 0x88e866ac
+        value = 0x0000000e # rumble, missile explosion: 14 frames instead of 7, to last as long as before
+
+    [[patch.be32]]
+        address = 0x88e866c4
+        value = 0x0000000e # rumble, barrel explosion: 14 frames instead of 7, to last as long as before
+
+    [[patch.be32]]
+        address = 0x88e8672c
+        value = 0x00000006 # rumble, drift starts or ends, big motor: 6 frames instead of 3, to last as long as before
+
+    [[patch.be32]]
+        address = 0x88e86734
+        value = 0x0000000c # rumble, drift starts or ends, small motor: 12 frames instead of 6, to last as long as before
+
+    [[patch.be32]]
+        address = 0x88641fc0
+        value = 0x60000000 # starting a list of jobs anew leaves its count of running jobs alone: setting it to 0 could lock the game up
+
+    [[patch.be32]]
+        address = 0x886430a0
+        value = 0x93bf0028 # that count is set to 0 once, when the list is made
