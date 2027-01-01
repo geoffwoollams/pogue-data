@@ -1,0 +1,40 @@
+title_name = "LEGO Indiana Jones 2: The Adventure Continues (TU2)"
+title_id = "4C4107ED"
+hash = "896A45259D1703C8" # default.xex
+
+[[patch]]
+    name = "Crash fix"
+    desc = "The game no longer closes by itself now and then while it starts. It could still draw a picture that it had just thrown away."
+    is_enabled = true
+
+    [[patch.be32]]
+        address = 0x824f34dc
+        value = 0x41990010
+
+    [[patch.be32]]
+        address = 0x824f34e8
+        value = 0x4099ffc0 # no picture: the way the game has for that already
+
+    [[patch.be32]]
+        address = 0x824f34ec
+        value = 0x8179a448
+
+    [[patch.be32]]
+        address = 0x824f34f0
+        value = 0x554a103a
+
+    [[patch.be32]]
+        address = 0x824f34f4
+        value = 0x7d6a5a14
+
+    [[patch.be32]]
+        address = 0x824f34f8
+        value = 0x816bfffc
+
+    [[patch.be32]]
+        address = 0x824f34fc
+        value = 0x2b0b0000 # the picture is gone: the same way
+
+    [[patch.be32]]
+        address = 0x824f3500
+        value = 0x419affa8
