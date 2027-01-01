@@ -38614,6 +38614,20 @@
           "level": "info"
         }
       ]
+    },
+    {
+      "id": "table-tennis-xbox360",
+      "title": "Rockstar Games Presents Table Tennis",
+      "kind": "console",
+      "game": [
+        "xbox360:545407DF"
+      ],
+      "min_pogue": "1.0.0",
+      "options": {
+        "patches": {
+          "Crash Fix": true
+        }
+      }
     }
   ]
 }
