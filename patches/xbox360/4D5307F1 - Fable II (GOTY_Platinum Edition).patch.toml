@@ -1,3 +1,8 @@
+# Copyright (C) 2026 Geoff Woollams
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Additional term (GPL 3, section 7(b), see NOTICE): this attribution must be kept in every copy:
+# "Based on pogue-data by Geoff Woollams, https://github.com/geoffwoollams/pogue-data"
+
 title_name = "Fable II"
 title_id = "4D5307F1"
 hash = "4145F96D2DEE2AB5" # default.xex

@@ -1,3 +1,8 @@
+# Copyright (C) 2026 Geoff Woollams
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Additional term (GPL 3, section 7(b), see NOTICE): this attribution must be kept in every copy:
+# "Based on pogue-data by Geoff Woollams, https://github.com/geoffwoollams/pogue-data"
+
 title_name = "Sonic & All-Stars Racing Transformed (TU2)"
 title_id = "5345085D"
 hash = "B6EB1BD77684BD66" # default.xex

@@ -1,3 +1,8 @@
+# Copyright (C) 2026 Geoff Woollams
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Additional term (GPL 3, section 7(b), see NOTICE): this attribution must be kept in every copy:
+# "Based on pogue-data by Geoff Woollams, https://github.com/geoffwoollams/pogue-data"
+
 title_name = "Assassin's Creed II"
 title_id = "5553083B"
 hash = "8B80FF41FE0EF8F0" # default.xex

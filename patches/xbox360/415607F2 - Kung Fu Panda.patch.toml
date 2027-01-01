@@ -1,3 +1,8 @@
+# Copyright (C) 2026 Geoff Woollams
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Additional term (GPL 3, section 7(b), see NOTICE): this attribution must be kept in every copy:
+# "Based on pogue-data by Geoff Woollams, https://github.com/geoffwoollams/pogue-data"
+
 title_name = "Kung Fu Panda"
 title_id = "415607F2"
 hash = "CB186BE0234BCDAB" # default.xex
